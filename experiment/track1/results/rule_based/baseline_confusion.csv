@@ -1,0 +1,8 @@
+expected,Open_Palm,Closed_Fist,Victory,Thumb_Up,Thumb_Down,Pointing_Up,ILoveYou,None,NO_HAND
+Open_Palm,79,0,0,0,0,0,0,31,0
+Closed_Fist,0,44,0,0,0,0,0,67,0
+Victory,0,0,44,0,0,1,0,65,0
+Thumb_Up,0,0,0,111,0,0,0,0,0
+Thumb_Down,0,0,0,0,110,0,0,0,0
+Pointing_Up,0,0,0,0,0,110,0,0,0
+ILoveYou,0,0,0,0,0,2,44,63,1

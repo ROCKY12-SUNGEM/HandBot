@@ -4,3 +4,15 @@ __pycache__/
 .DS_Store
 assets/models/*.task
 assets/models/*.tmp
+
+# Track 1 - Personal baseline images
+/experiment/track1/data/baseline/**/*.png
+/experiment/track1/data/baseline/**/*.jpg
+/experiment/track1/data/baseline/**/*.jpeg
+/experiment/track1/data/baseline/**/*.webp
+
+# Track 1 dataset images
+**/track1_data/**/*.png
+**/track1_data/**/*.jpg
+**/track1_data/**/*.jpeg
+**/track1_data/**/*.webp
